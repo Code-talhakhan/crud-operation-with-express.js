@@ -1,0 +1,29 @@
+{
+  "name": "my_api_key_crud_operation",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.mjs",
+  "scripts": {
+    
+    "Start": "node server.mjs",
+    "dev": "nodemon server.mjs",
+    "test": "echo \"Error: no test specified\" && exit 1"
+    
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sufiyanfaisal008/My_API_Key_Crud_Operation.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/sufiyanfaisal008/My_API_Key_Crud_Operation/issues"
+  },
+  "homepage": "https://github.com/sufiyanfaisal008/My_API_Key_Crud_Operation#readme",
+  "dependencies": {
+    "axios": "^1.19.0",
+    "cors": "^2.8.6",
+    "express": "^4.22.2",
+    "mongoose": "^7.3.1"
+  }
+}
